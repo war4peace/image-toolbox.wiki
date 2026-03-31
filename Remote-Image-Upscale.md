@@ -91,7 +91,7 @@ Based on measured results using the FP16 7B SeedVR2 model, upscaling 1600×1200p
 - Remote cost at $0.89/h for RTX 5090 on RunPod (price may vary)
 - Local electricity cost excluded (negligible at typical residential rates)
 
-**Conclusion:** A used RTX 3090 (currently ~$400-500) pays for itself after roughly 5,000–6,000 images compared to remote upscaling, and is faster in absolute terms. Remote upscaling makes sense for occasional use, large one-off batches, or when local hardware is unavailable.
+**Conclusion:** A used RTX 3090 (currently ~$400-500) pays for itself after roughly 5,000–6,000 images compared to remote upscaling, and is faster in absolute terms. Remote upscaling makes sense for occasional use, medium one-off batches, or when local hardware is unavailable.
 
 ---
 
