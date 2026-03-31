@@ -30,7 +30,7 @@ Images | Local RTX 3090 | Remote RTX 5090 | Remote cost
 30,000 | 235 h | 271 h | $241.04
 
 
-<p><code>sdpa</code> (PyTorch SDPA) is the recommended attention mode. SageAttention 2 was tested on the RTX 5090 and was slower (24.4s). SageAttention 3 for Blackwell is not yet available as a standalone package.</p>
+<p><code>sdpa</code> (PyTorch SDPA) is the recommended attention mode. SageAttention 2 was tested on the RTX 5090 and offered similar performance. SageAttention 3 for Blackwell was not yet tested.</p>
 <hr>
 <h2>Troubleshooting</h2>
 <p><strong>SeedVR2 fails to load (IMPORT FAILED)</strong>
