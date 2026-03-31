@@ -33,19 +33,19 @@ Images | Local RTX 3090 | Remote RTX 5090 | Remote cost
 <p><code>sdpa</code> (PyTorch SDPA) is the recommended attention mode. SageAttention 2 was tested on the RTX 5090 and offered similar performance. SageAttention 3 for Blackwell was not yet tested.</p>
 <hr>
 <h2>Troubleshooting</h2>
-<p><strong>SeedVR2 fails to load (IMPORT FAILED)</strong>
+<p><strong>SeedVR2 fails to load (IMPORT FAILED)</strong>:<br>
 Run the version fix and restart ComfyUI:</p>
 <pre><code class="language-bash">pip install "transformers&lt;5.0" "diffusers==0.32.2"
 </code></pre>
-<p><strong>SSH connection refused</strong>
+<p><strong>SSH connection refused</strong>:<br>
 Verify the pod is running and your SSH public key is registered in RunPod Settings. If you added the key after creating the pod, use the RunPod web terminal to add it manually:</p>
 <pre><code class="language-bash">echo "YOUR_PUBLIC_KEY" &gt;&gt; ~/.ssh/authorized_keys
 </code></pre>
-<p><strong>Pod stop failed</strong>
+<p><strong>Pod stop failed</strong>:<br>
 The RunPod REST API call failed. Stop the pod manually from the dashboard to avoid unexpected charges. Pod ID is shown in the session summary.</p>
 <p><strong>Downloads timing out</strong>
 Re-run the failed <code>pip install</code> command. Downloads resume from the point of failure for most packages. For <code>git clone</code>, delete the partial directory and clone again.</p>
-<p><strong>ComfyUI not detected as running</strong>
+<p><strong>ComfyUI not detected as running</strong>:<br>
 The script checks <code>http://localhost:8188/system_stats</code> on the pod. If ComfyUI was started outside the venv, it may not be reachable. Stop it and let <code>remote-image-upscale.ps1</code> start it correctly.</p></body></html><!--EndFragment-->
 </body>
 </html># Remote Image Upscaling with RunPod
